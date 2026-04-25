@@ -11,6 +11,17 @@ This repo contains a quick checklist to set up a basic web-dev environment on Wi
 
 ---
 
+## Experiment files
+
+This repo also includes a tiny webpage you can run locally:
+- `index.html`
+- `style.css`
+- `script.js`
+
+**Run it (Five Server):** open this folder in VS Code → right-click `index.html` → **Open with Five Server**.
+
+---
+
 ## 1) Install Git
 
 Download and install Git:
